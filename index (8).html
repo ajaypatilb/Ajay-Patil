@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajay Patil | Creator, Gamer &amp; Developer</title>
+<meta name="description" content="Ajay Patil - Creator, Gamer and Developer">
+<meta name="author" content="Ajay Patil">
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#f3f0e8;--card:#fffdf8;--ink:#17181c;--muted:#5c5d64;--line:#17181c;--accent:#3d3df5;--on-accent:#fff;--pop:#d4f24a}
+@media (prefers-color-scheme:dark){:root{--bg:#121316;--card:#1b1d22;--ink:#f1efe8;--muted:#a9a9b0;--line:#55575f;--accent:#9b9bff;--on-accent:#121316}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:900;font-size:22px;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:22px;font-size:15px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{padding:clamp(40px,9vw,110px) 0}
+h1{font-size:clamp(56px,13vw,152px);line-height:.92;letter-spacing:-.045em;font-weight:900}
+h1 span{color:var(--accent);display:block}
+.lead{max-width:540px;font-size:clamp(18px,2.4vw,22px);margin:30px 0}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
+.roles li{background:var(--pop);color:#17181c;font-weight:800;padding:4px 14px;border-radius:99px;font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;border:2px solid var(--line);border-radius:10px;padding:12px 22px;font-weight:800;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 var(--line)}
+.btn.main{background:var(--accent);color:var(--on-accent)}
+section{border-top:2px solid var(--line);padding:clamp(48px,7vw,88px) 0}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.1;letter-spacing:-.03em;margin-bottom:32px}
+h3{font-size:22px;line-height:1.25;margin-bottom:8px}
+.about p{font-size:clamp(20px,2.8vw,30px);line-height:1.45;max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:26px}
+.card p{color:var(--muted)}
+.feature{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;margin-bottom:18px;padding:clamp(26px,4vw,48px)}
+.feature h3{font-size:clamp(28px,4vw,40px)}
+.feature .btn{margin-top:24px}
+.flow{list-style:none;counter-reset:s;display:grid;gap:12px}
+.flow li{counter-increment:s;display:flex;gap:14px;align-items:center;border:2px dashed var(--line);border-radius:12px;padding:14px 18px;font-weight:700}
+.flow li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:var(--pop);color:#17181c}
+.card a.more{display:inline-block;margin-top:18px;font-weight:800;text-underline-offset:5px}
+.contact{text-align:center}
+.contact h2{font-size:clamp(44px,9vw,100px)}
+.contact .actions{justify-content:center}
+footer{border-top:2px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+@media (max-width:720px){.feature{grid-template-columns:1fr}}
+</style>
+</head>
+<body id="top">
+
+<header class="wrap">
+  <a class="logo" href="#top">AP.</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#do">What I do</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <h1>Ajay<span>Patil</span></h1>
+    <ul class="roles"><li>Creator</li><li>Gamer</li><li>Developer</li></ul>
+    <p class="lead">I create digital content, build websites and explore new ideas through technology, gaming and creativity.</p>
+    <div class="actions">
+      <a class="btn main" href="#work">See my work</a>
+      <a class="btn" href="https://www.instagram.com/ajay_patil_2221/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>I'm a technology enthusiast interested in gaming, digital content and website development. I enjoy turning ideas into useful digital projects and keep learning new skills.</p>
+    </div>
+  </section>
+
+  <section id="do">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <div class="grid">
+        <div class="card"><h3>Gaming</h3><p>Gaming content, ideas and experiences focused on mobile gaming.</p></div>
+        <div class="card"><h3>Content creation</h3><p>Videos and digital content for social platforms.</p></div>
+        <div class="card"><h3>Web development</h3><p>Modern, useful websites built with web technologies.</p></div>
+        <div class="card"><h3>Digital projects</h3><p>Experimenting with new ideas and turning concepts into projects.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <article class="card feature">
+        <div>
+          <h3>Task Reward System</h3>
+          <p>A web-based task and reward platform where members complete tasks, earn coins and manage withdrawals.</p>
+          <a class="btn main" href="https://ajaypatilb.github.io/task-reward-system/index.html" target="_blank" rel="noopener noreferrer">Open live project</a>
+        </div>
+        <ol class="flow" aria-label="How it works"><li>Complete tasks</li><li>Earn coins</li><li>Manage withdrawals</li></ol>
+      </article>
+      <div class="grid">
+        <article class="card">
+          <h3>My first project</h3>
+          <p>One of my early web projects, from the start of my journey into website development.</p>
+          <a class="more" href="https://ajaypatilb.github.io/my-first-project/" target="_blank" rel="noopener noreferrer">Open live project</a>
+        </article>
+        <article class="card">
+          <h3>Content creation</h3>
+          <p>Gaming and digital content created for YouTube and social media platforms.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's connect.</h2>
+      <div class="actions">
+        <a class="btn main" href="https://www.instagram.com/ajay_patil_2221/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year">2026</span> Ajay Patil. All rights reserved.</div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
